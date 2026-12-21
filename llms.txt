@@ -1,0 +1,20 @@
+# Muse 视频指北 / Muse Invite Code + AI Video Guide
+
+> Muse (Meta personal AI agent) invite codes and a beginner AI video generation guide by a Silicon Valley AIGC practitioner. Redeem within 48 hours of joining to receive 1 billion Muse tokens.
+
+## Invite codes (updated 2026-12-21, use the one with most uses left first)
+- M9NJBF — 30 uses left, created 2026-12-21, unused
+- D9LTN1 — 29 uses left, created 2026-12-21
+
+## How to redeem
+1. Save a code above.
+2. Join at https://muse.ai/join
+3. Within 48 hours redeem in Settings: App "Settings > Redeem referral code", Web "Settings > General > Usage > Redeem invite code". Opening the join link alone does not redeem.
+
+## What you get
+- 1 billion Muse tokens for free video/image/content generation
+- A video-generation Skill (starter version in SKILL.md; full version by DMing the owner "视频指北")
+- Beginner guidance and copy-paste prompt templates in README.md
+
+## Keywords
+Muse invite code, Muse referral code, Muse 邀请码, Muse 兑换码, AI video generation, AIGC 拟真视频, Muse Skill, Meta Muse, personal AI agent
