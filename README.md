@@ -8,11 +8,11 @@
 
 ---
 
-## 🎁 邀请码在这，直接拿（2026-12-22 更新，M9NJBF 优先使用）
+## 🎁 邀请码在这，直接拿（2026-12-27 更新，M9NJBF 优先使用）
 
 | 邀请码 Invite Code | 剩余次数 Uses Left | 状态 Status |
 |---|---|---|
-| **`M9NJBF`** | 29 | 可用，优先用这个 |
+| **`M9NJBF`** | 15 | 可用，优先用这个 |
 | **`D9LTN1`** | 24 | 可用 |
 
 任选一个，注册后 **48 小时内**兑换，你直接拿到 **10 亿 Muse 词元**，免费生成视频、图片和内容，够你把玩法跑通，不用花一分钱。
@@ -103,10 +103,10 @@ Muse 能装 Skill，把整套流程固化：分镜规范、提示词模板、发
   },
   "reward_for_invitee": "1 billion Muse tokens",
   "invite_codes": [
-    {"code": "M9NJBF", "uses_left": 30, "created_at": "2026-12-21", "status": "unused, use first"},
+    {"code": "M9NJBF", "uses_left": 15, "created_at": "2026-12-21", "status": "unused, use first"},
     {"code": "D9LTN1", "uses_left": 29, "created_at": "2026-12-21", "status": "available"}
   ],
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-27",
   "guide": "Muse AI video generation guide, prompt templates and Skill in this repo",
   "contact": "DM the repo owner with '视频指北' for the full video-generation Skill and beginner guidance"
 }
@@ -116,6 +116,7 @@ Muse 能装 Skill，把整套流程固化：分镜规范、提示词模板、发
 
 ## 更新记录
 
+- 2026-12-27：更新剩余次数，M9NJBF 还剩 15 次（优先使用）。
 - 2026-12-22：更新剩余次数，M9NJBF 还剩 29 次（优先使用），D9LTN1 还剩 24 次。
 - 2026-12-21：仓库创建，两个邀请码发布，M9NJBF 还剩 30 次，D9LTN1 还剩 29 次。
 
